@@ -12,6 +12,9 @@ app.get('/', (req, res) => {
   res.send('node API server v1.1')
 })
 
+// stopped here
+app.post('/api/products', (req, res) => {})
+
 mongoose.connect(CONNECTION_STRING)
   .then(() => {
     console.log('Connected!')
